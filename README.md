@@ -1,6 +1,6 @@
 # Coffee Shop Sales: analysis, forecasting and basket analysis
 
-End-to-end analysis of 6 months of transactions (January to June 2023) from 3 New York coffee shops: Astoria, Hell's Kitchen and Lower Manhattan. The data is the Kaggle **Coffee Shop Sales** dataset, with 149,116 sales lines.
+End-to-end analysis of 6 months of transactions (January to June 2023) from 3 New York coffee shops: Astoria, Hell's Kitchen and Lower Manhattan. The data is the Kaggle [Coffee Shop Sales](https://www.kaggle.com/datasets/srisyra02/coffee-shop-sales-dataset) dataset, with 149,116 sales lines.
 
 ## Questions
 
@@ -49,7 +49,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt        # also installs the local coffee_sales package
 ```
 
-Download the **Coffee Shop Sales** CSV from Kaggle and save it as `data/raw/Coffee Shop Sales.csv`. The data is not versioned.
+Download the CSV from [Kaggle](https://www.kaggle.com/datasets/srisyra02/coffee-shop-sales-dataset) and save it as `data/raw/Coffee Shop Sales.csv`. The data is not versioned.
 
 ```bash
 streamlit run app/dashboard.py
