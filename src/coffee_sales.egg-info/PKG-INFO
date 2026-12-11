@@ -1,9 +1,0 @@
-Metadata-Version: 2.4
-Name: coffee-sales
-Version: 0.1.0
-Summary: Analyse et prévision des ventes de 3 coffee shops new-yorkais
-Requires-Python: >=3.10
-Requires-Dist: pandas
-Requires-Dist: scikit-learn
-Requires-Dist: plotly
-Requires-Dist: streamlit
