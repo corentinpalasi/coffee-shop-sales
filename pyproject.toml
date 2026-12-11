@@ -1,0 +1,17 @@
+# Comment construire le package : avec l'outil setuptools
+
+[build-system]
+requires = ["setuptools>=68"]               # outil nécessaire pour installer le package
+build-backend = "setuptools.build_meta"     # moteur d'installation utilisé
+
+# Carte d'identité du package
+[project]
+name = "coffee-sales"                       # nom du package
+version = "0.1.0"                           # numéro de version
+description = "Analyse et prévision des ventes de 3 coffee shops new-yorkais"
+requires-python = ">=3.10"                  # version minimale de Python
+dependencies = ["pandas", "scikit-learn", "plotly", "streamlit"]  # bibliothèques installées automatiquement
+
+# Où trouver le code
+[tool.setuptools.packages.find]
+where = ["src"]                             # le code du package est dans le dossier src/

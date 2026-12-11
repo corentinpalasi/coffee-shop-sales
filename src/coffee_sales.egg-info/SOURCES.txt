@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/coffee_sales/__init__.py
+src/coffee_sales/config.py
+src/coffee_sales/data.py
+src/coffee_sales.egg-info/PKG-INFO
+src/coffee_sales.egg-info/SOURCES.txt
+src/coffee_sales.egg-info/dependency_links.txt
+src/coffee_sales.egg-info/requires.txt
+src/coffee_sales.egg-info/top_level.txt
